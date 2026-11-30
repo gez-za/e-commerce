@@ -1,0 +1,15 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+const ctx = await browser.newContext({ locale: "fr-FR", viewport: { width: 390, height: 844 }, isMobile: true });
+const page = await ctx.newPage();
+const errors = [];
+page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+page.on("pageerror", (e) => errors.push(String(e)));
+await page.goto("http://localhost:3000/", { waitUntil: "networkidle", timeout: 60000 });
+await page.waitForTimeout(3500);
+await page.locator("text=Chargement").first().waitFor({ state: "hidden", timeout: 15000 }).catch(() => {});
+await page.evaluate(() => window.scrollTo(0, 700));
+await page.waitForTimeout(800);
+await page.screenshot({ path: ".logs/shots2/h-a5.png" });
+console.log("errors:", errors.length, errors.slice(0, 5));
+await browser.close();

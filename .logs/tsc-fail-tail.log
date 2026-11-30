@@ -1,0 +1,40 @@
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:17:09+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:17:12+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+Seed → http://127.0.0.1:54321
+Compte admin créé : admin@ngoa.cm
+Profil admin : Modification du rôle non autorisée
+Catégorie sneakers en place.
+Collections en place.
+Produit ngoa-classic-noir-or (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-perle (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-argent (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-craie (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-ciel (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-cacao (variantes: 7, images: 4)
+Produit ngoa-classic-violet-nuit (variantes: 7, images: 4)
+Produit ngoa-classic-rouge-signature (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-anthracite (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-pur (variantes: 7, images: 4)
+Produit ngoa-classic-bordeaux (variantes: 7, images: 4)
+Produit ngoa-classic-noir-grenat (variantes: 7, images: 4)
+Seed terminé.
+[2026-11-27T13:17:15+01:00] db:seed ok
+src/app/api/admin/orders/[id]/status/route.ts(35,5): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+[2026-11-27T13:17:25+01:00] ST_TSC_FAIL (needs manual fixes, see tail below)

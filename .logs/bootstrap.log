@@ -1,0 +1,579 @@
+[2026-11-27T09:24:03+01:00] watcher start (pid 21256)
+[2026-11-27T13:09:07+01:00] retry-supabase gave up -> relaunching
+[2026-11-27T13:13:37+01:00] supabase is up
+Stopped services: [supabase_imgproxy_e-commerce supabase_edge_runtime_e-commerce supabase_analytics_e-commerce supabase_vector_e-commerce supabase_pooler_e-commerce]
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:13:39+01:00] .env.local written (url=http://127.0.0.1:54321)
+
+> ngoa-footwear@0.1.0 db:reset
+> supabase db reset
+
+Target: local stack (127.0.0.1:54322)
+Resetting local database...
+Recreating database...
+Initialising schema...
+Seeding globals from roles.sql...
+Applying migration 000001_foundations.sql...
+Applying migration 000002_catalog.sql...
+Applying migration 000003_inventory.sql...
+Applying migration 000004_orders.sql...
+Applying migration 000005_settings.sql...
+Applying migration 000006_rls.sql...
+Applying migration 000007_functions.sql...
+Applying migration 000008_storage.sql...
+Applying migration 000009_contact.sql...
+Seeding data from supabase/seed.sql...
+Restarting containers...
+Finished supabase db reset.
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:14:12+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:14:15+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+⚠️  Node.js 20 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 22 or later. For more information, visit: https://github.com/orgs/supabase/discussions/45715
+/home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/realtime-js/dist/main/lib/websocket-factory.js:86
+        throw new Error(errorMessage);
+              ^
+
+Error: Node.js detected but native WebSocket not found.
+
+Suggested solution: Ensure you are running Node.js 22+ or provide a WebSocket implementation via the transport option.
+    at WebSocketFactory.getWebSocketConstructor (/home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/realtime-js/dist/main/lib/websocket-factory.js:86:15)
+    at RealtimeClient._initializeOptions (/home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/realtime-js/dist/main/RealtimeClient.js:656:164)
+    at new RealtimeClient (/home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/realtime-js/dist/main/RealtimeClient.js:185:43)
+    at SupabaseClient._initRealtimeClient (file:///home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/supabase-js/dist/index.mjs:923:10)
+    at new SupabaseClient (file:///home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/supabase-js/dist/index.mjs:715:24)
+    at createClient (file:///home/gez-za/WebstormProjects/e-commerce/node_modules/@supabase/supabase-js/dist/index.mjs:956:9)
+    at file:///home/gez-za/WebstormProjects/e-commerce/scripts/seed.mjs:59:15
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.2
+[2026-11-27T13:14:15+01:00] ST_SEED_FAIL
+[2026-11-27T13:16:36+01:00] watcher start (pid 188219)
+[2026-11-27T13:16:36+01:00] supabase is up
+Stopped services: [supabase_imgproxy_e-commerce supabase_edge_runtime_e-commerce supabase_analytics_e-commerce supabase_vector_e-commerce supabase_pooler_e-commerce]
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:16:38+01:00] .env.local written (url=http://127.0.0.1:54321)
+
+> ngoa-footwear@0.1.0 db:reset
+> supabase db reset
+
+Target: local stack (127.0.0.1:54322)
+Resetting local database...
+Recreating database...
+Initialising schema...
+Seeding globals from roles.sql...
+Applying migration 000001_foundations.sql...
+Applying migration 000002_catalog.sql...
+Applying migration 000003_inventory.sql...
+Applying migration 000004_orders.sql...
+Applying migration 000005_settings.sql...
+Applying migration 000006_rls.sql...
+Applying migration 000007_functions.sql...
+Applying migration 000008_storage.sql...
+Applying migration 000009_contact.sql...
+Seeding data from supabase/seed.sql...
+Restarting containers...
+Finished supabase db reset.
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:17:09+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:17:12+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+Seed → http://127.0.0.1:54321
+Compte admin créé : admin@ngoa.cm
+Profil admin : Modification du rôle non autorisée
+Catégorie sneakers en place.
+Collections en place.
+Produit ngoa-classic-noir-or (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-perle (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-argent (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-craie (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-ciel (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-cacao (variantes: 7, images: 4)
+Produit ngoa-classic-violet-nuit (variantes: 7, images: 4)
+Produit ngoa-classic-rouge-signature (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-anthracite (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-pur (variantes: 7, images: 4)
+Produit ngoa-classic-bordeaux (variantes: 7, images: 4)
+Produit ngoa-classic-noir-grenat (variantes: 7, images: 4)
+Seed terminé.
+[2026-11-27T13:17:15+01:00] db:seed ok
+src/app/api/admin/orders/[id]/status/route.ts(35,5): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+[2026-11-27T13:17:25+01:00] ST_TSC_FAIL (needs manual fixes, see tail below)
+[2026-11-27T13:18:40+01:00] watcher start (pid 193823)
+[2026-11-27T13:18:40+01:00] supabase is up
+Stopped services: [supabase_imgproxy_e-commerce supabase_edge_runtime_e-commerce supabase_analytics_e-commerce supabase_vector_e-commerce supabase_pooler_e-commerce]
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:18:42+01:00] .env.local written (url=http://127.0.0.1:54321)
+
+> ngoa-footwear@0.1.0 db:reset
+> supabase db reset
+
+Target: local stack (127.0.0.1:54322)
+Resetting local database...
+Recreating database...
+Initialising schema...
+Seeding globals from roles.sql...
+Applying migration 000001_foundations.sql...
+Applying migration 000002_catalog.sql...
+Applying migration 000003_inventory.sql...
+Applying migration 000004_orders.sql...
+Applying migration 000005_settings.sql...
+Applying migration 000006_rls.sql...
+Applying migration 000007_functions.sql...
+Applying migration 000008_storage.sql...
+Applying migration 000009_contact.sql...
+Seeding data from supabase/seed.sql...
+Restarting containers...
+Finished supabase db reset.
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:19:14+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:19:16+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+Seed → http://127.0.0.1:54321
+Compte admin créé : admin@ngoa.cm
+Profil admin : Modification du rôle non autorisée
+Catégorie sneakers en place.
+Collections en place.
+Produit ngoa-classic-noir-or (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-perle (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-argent (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-craie (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-ciel (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-cacao (variantes: 7, images: 4)
+Produit ngoa-classic-violet-nuit (variantes: 7, images: 4)
+Produit ngoa-classic-rouge-signature (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-anthracite (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-pur (variantes: 7, images: 4)
+Produit ngoa-classic-bordeaux (variantes: 7, images: 4)
+Produit ngoa-classic-noir-grenat (variantes: 7, images: 4)
+Seed terminé.
+[2026-11-27T13:19:19+01:00] db:seed ok
+[2026-11-27T13:19:23+01:00] tsc ok
+[2026-11-27T13:19:36+01:00] eslint ok
+
+> ngoa-footwear@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+
+> Build error occurred
+Error: `partialPrefetching` requires `cacheComponents` to be enabled. Please update your next.config.ts accordingly.
+    at ignore-listed frames
+[2026-11-27T13:19:37+01:00] ST_BUILD_FAIL
+[2026-11-27T13:20:43+01:00] watcher start (pid 198585)
+[2026-11-27T13:20:43+01:00] supabase is up
+Stopped services: [supabase_imgproxy_e-commerce supabase_edge_runtime_e-commerce supabase_analytics_e-commerce supabase_vector_e-commerce supabase_pooler_e-commerce]
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:20:45+01:00] .env.local written (url=http://127.0.0.1:54321)
+
+> ngoa-footwear@0.1.0 db:reset
+> supabase db reset
+
+Target: local stack (127.0.0.1:54322)
+Resetting local database...
+Recreating database...
+Initialising schema...
+Seeding globals from roles.sql...
+Applying migration 000001_foundations.sql...
+Applying migration 000002_catalog.sql...
+Applying migration 000003_inventory.sql...
+Applying migration 000004_orders.sql...
+Applying migration 000005_settings.sql...
+Applying migration 000006_rls.sql...
+Applying migration 000007_functions.sql...
+Applying migration 000008_storage.sql...
+Applying migration 000009_contact.sql...
+Seeding data from supabase/seed.sql...
+Restarting containers...
+Finished supabase db reset.
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:21:14+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:21:17+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+Seed → http://127.0.0.1:54321
+Compte admin créé : admin@ngoa.cm
+Profil admin : Modification du rôle non autorisée
+Catégorie sneakers en place.
+Collections en place.
+Produit ngoa-classic-noir-or (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-perle (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-argent (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-craie (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-ciel (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-cacao (variantes: 7, images: 4)
+Produit ngoa-classic-violet-nuit (variantes: 7, images: 4)
+Produit ngoa-classic-rouge-signature (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-anthracite (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-pur (variantes: 7, images: 4)
+Produit ngoa-classic-bordeaux (variantes: 7, images: 4)
+Produit ngoa-classic-noir-grenat (variantes: 7, images: 4)
+Seed terminé.
+[2026-11-27T13:21:19+01:00] db:seed ok
+[2026-11-27T13:21:23+01:00] tsc ok
+[2026-11-27T13:21:33+01:00] eslint ok
+
+> ngoa-footwear@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 41ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 12.3s
+  Running TypeScript ...
+  Finished TypeScript in 15.8s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/29) ...
+  Generating static pages using 11 workers (7/29) 
+  Generating static pages using 11 workers (14/29) 
+Error occurred prerendering page "/checkout". Read more: https://nextjs.org/docs/messages/prerender-error
+TypeError: Cannot read properties of undefined (reading 'toLowerCase')
+    at <unknown> (src/components/checkout/checkout-client.tsx:396:59)
+  394 |               <TruckIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+  395 |               {selectedZone
+> 396 |                 ? `Livraison ${selectedZone.estimatedDays.toLowerCase()} à ${selectedZone.name}.`
+      |                                                           ^
+  397 |                 : "Choisissez une zone de livraison."}
+  398 |             </p>
+  399 |           </div> {
+  digest: '3687057238'
+}
+Export encountered an error on /(store)/checkout/page: /checkout, exiting the build.
+⨯ Next.js build worker exited with code: 1 and signal: null
+[2026-11-27T13:22:06+01:00] ST_BUILD_FAIL
+[2026-11-27T13:24:53+01:00] watcher start (pid 206043)
+[2026-11-27T13:24:53+01:00] supabase is up
+Stopped services: [supabase_imgproxy_e-commerce supabase_edge_runtime_e-commerce supabase_analytics_e-commerce supabase_vector_e-commerce supabase_pooler_e-commerce]
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:24:55+01:00] .env.local written (url=http://127.0.0.1:54321)
+
+> ngoa-footwear@0.1.0 db:reset
+> supabase db reset
+
+Target: local stack (127.0.0.1:54322)
+Resetting local database...
+Recreating database...
+Initialising schema...
+Seeding globals from roles.sql...
+Applying migration 000001_foundations.sql...
+Applying migration 000002_catalog.sql...
+Applying migration 000003_inventory.sql...
+Applying migration 000004_orders.sql...
+Applying migration 000005_settings.sql...
+Applying migration 000006_rls.sql...
+Applying migration 000007_functions.sql...
+Applying migration 000008_storage.sql...
+Applying migration 000009_contact.sql...
+Seeding data from supabase/seed.sql...
+Restarting containers...
+Finished supabase db reset.
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:25:26+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:25:28+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+Seed → http://127.0.0.1:54321
+Compte admin créé : admin@ngoa.cm
+Profil admin : Modification du rôle non autorisée
+Catégorie sneakers en place.
+Collections en place.
+Produit ngoa-classic-noir-or (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-perle (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-argent (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-craie (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-ciel (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-cacao (variantes: 7, images: 4)
+Produit ngoa-classic-violet-nuit (variantes: 7, images: 4)
+Produit ngoa-classic-rouge-signature (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-anthracite (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-pur (variantes: 7, images: 4)
+Produit ngoa-classic-bordeaux (variantes: 7, images: 4)
+Produit ngoa-classic-noir-grenat (variantes: 7, images: 4)
+Seed terminé.
+[2026-11-27T13:25:30+01:00] db:seed ok
+[2026-11-27T13:25:44+01:00] tsc ok
+[2026-11-27T13:25:56+01:00] eslint ok
+
+> ngoa-footwear@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 51ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1555ms
+  Running TypeScript ...
+  Finished TypeScript in 7.0s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/29) ...
+  Generating static pages using 11 workers (7/29) 
+  Generating static pages using 11 workers (14/29) 
+  Generating static pages using 11 workers (21/29) 
+✓ Generating static pages using 11 workers (29/29) in 1550ms
+  Finalizing page optimization ...
+
+Route (app)                        Revalidate  Expire
+┌ ○ /                                      1m      1y
+├ ○ /_not-found
+├ ○ /about                                 5m      1y
+├ ƒ /admin
+├ ƒ /admin/customers
+├ ƒ /admin/login
+├ ƒ /admin/messages
+├ ƒ /admin/newsletter
+├ ƒ /admin/orders
+├ ƒ /admin/orders/[id]
+├ ƒ /admin/products
+├ ƒ /admin/products/[id]
+├ ƒ /admin/products/new
+├ ƒ /admin/settings
+├ ƒ /api/admin/messages/[id]
+├ ƒ /api/admin/newsletter/[id]
+├ ƒ /api/admin/orders/[id]/status
+├ ƒ /api/admin/products
+├ ƒ /api/admin/products/[id]
+├ ƒ /api/admin/settings
+├ ƒ /api/checkout
+├ ƒ /api/contact
+├ ƒ /api/newsletter
+├ ƒ /api/orders/track
+├ ○ /cart                                  5m      1y
+├ ○ /checkout                              5m      1y
+├ ○ /collections                           5m      1y
+├ ƒ /collections/[slug]
+├ ○ /contact                               5m      1y
+├ ○ /informations                          5m      1y
+├ ○ /order-tracking                        5m      1y
+├ ƒ /products/[slug]
+├ ○ /robots.txt
+├ ƒ /shop
+└ ○ /sitemap.xml                           1h      1y
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[2026-11-27T13:26:10+01:00] BSTRAP_OK
+[2026-11-27T13:37:06+01:00] watcher start (pid 223798)
+[2026-11-27T13:37:06+01:00] supabase is up
+Stopped services: [supabase_imgproxy_e-commerce supabase_edge_runtime_e-commerce supabase_analytics_e-commerce supabase_vector_e-commerce supabase_pooler_e-commerce]
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:37:08+01:00] .env.local written (url=http://127.0.0.1:54321)
+
+> ngoa-footwear@0.1.0 db:reset
+> supabase db reset
+
+Target: local stack (127.0.0.1:54322)
+Resetting local database...
+Recreating database...
+Initialising schema...
+Seeding globals from roles.sql...
+Applying migration 000001_foundations.sql...
+Applying migration 000002_catalog.sql...
+Applying migration 000003_inventory.sql...
+Applying migration 000004_orders.sql...
+Applying migration 000005_settings.sql...
+Applying migration 000006_rls.sql...
+Applying migration 000007_functions.sql...
+Applying migration 000008_storage.sql...
+Applying migration 000009_contact.sql...
+Seeding data from supabase/seed.sql...
+Restarting containers...
+Finished supabase db reset.
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:37:40+01:00] db:reset ok
+
+> ngoa-footwear@0.1.0 db:types
+> supabase gen types typescript --local > src/types/supabase.ts
+
+Warning: --local isn't needed (local is the default) and will be removed in v4
+Target: local stack (127.0.0.1:54322)
+Connecting to 127.0.0.1 54322
+Generated TypeScript is unformatted. Format it with:
+  npx oxfmt <generated-file.ts>
+A new version of Supabase CLI is available: v3.4.0 (currently installed v3.2.0)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+[2026-11-27T13:37:42+01:00] db:types ok (454 lines)
+
+> ngoa-footwear@0.1.0 db:seed
+> node scripts/seed.mjs
+
+Seed → http://127.0.0.1:54321
+Compte admin créé : admin@ngoa.cm
+Profil admin : Modification du rôle non autorisée
+Catégorie sneakers en place.
+Collections en place.
+Produit ngoa-classic-noir-or (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-perle (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-argent (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-craie (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-ciel (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-cacao (variantes: 7, images: 4)
+Produit ngoa-classic-violet-nuit (variantes: 7, images: 4)
+Produit ngoa-classic-rouge-signature (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-anthracite (variantes: 7, images: 4)
+Produit ngoa-classic-blanc-pur (variantes: 7, images: 4)
+Produit ngoa-classic-bordeaux (variantes: 7, images: 4)
+Produit ngoa-classic-noir-grenat (variantes: 7, images: 4)
+Seed terminé.
+[2026-11-27T13:37:44+01:00] db:seed ok
+[2026-11-27T13:37:51+01:00] tsc ok
+[2026-11-27T13:38:05+01:00] eslint ok
+
+> ngoa-footwear@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 66ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1379ms
+  Running TypeScript ...
+  Finished TypeScript in 6.2s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/29) ...
+  Generating static pages using 11 workers (7/29) 
+  Generating static pages using 11 workers (14/29) 
+  Generating static pages using 11 workers (21/29) 
+✓ Generating static pages using 11 workers (29/29) in 2.3s
+  Finalizing page optimization ...
+
+Route (app)                        Revalidate  Expire
+┌ ○ /                                      1m      1y
+├ ○ /_not-found
+├ ○ /about                                 5m      1y
+├ ƒ /admin
+├ ƒ /admin/customers
+├ ƒ /admin/login
+├ ƒ /admin/messages
+├ ƒ /admin/newsletter
+├ ƒ /admin/orders
+├ ƒ /admin/orders/[id]
+├ ƒ /admin/products
+├ ƒ /admin/products/[id]
+├ ƒ /admin/products/new
+├ ƒ /admin/settings
+├ ƒ /api/admin/messages/[id]
+├ ƒ /api/admin/newsletter/[id]
+├ ƒ /api/admin/orders/[id]/status
+├ ƒ /api/admin/products
+├ ƒ /api/admin/products/[id]
+├ ƒ /api/admin/settings
+├ ƒ /api/checkout
+├ ƒ /api/contact
+├ ƒ /api/newsletter
+├ ƒ /api/orders/track
+├ ○ /cart                                  5m      1y
+├ ○ /checkout                              5m      1y
+├ ○ /collections                           5m      1y
+├ ƒ /collections/[slug]
+├ ○ /contact                               5m      1y
+├ ○ /informations                          5m      1y
+├ ○ /order-tracking                        5m      1y
+├ ƒ /products/[slug]
+├ ○ /robots.txt
+├ ƒ /shop
+└ ○ /sitemap.xml                           1h      1y
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[2026-11-27T13:38:19+01:00] BSTRAP_OK

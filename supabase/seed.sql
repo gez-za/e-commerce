@@ -1,0 +1,2 @@
+-- Intentionally empty. Catalog data is seeded via `npm run db:seed`
+-- (scripts/seed.mjs) after `npm run db:reset`.

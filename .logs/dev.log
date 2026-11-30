@@ -1,0 +1,134 @@
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.118:3001
+- Environments: .env.local
+✓ Ready in 871ms
+✓ Running next.config.ts took 41ms
+
+○ Compiling / ...
+ GET / 200 in 7.4s (next.js: 6.0s, proxy.ts: 277ms, application-code: 1130ms)
+ GET / 200 in 953ms (next.js: 153ms, proxy.ts: 30ms, application-code: 770ms)
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="(store)/" loading={null}>
+        <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+          <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} unauthorized={undefined} ...>
+            <RedirectBoundary>
+              <RedirectErrorBoundary router={{...}}>
+                <InnerLayoutRouter url="/" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                  <SegmentViewNode type="page" pagePath="(store)/pa...">
+                    <SegmentTrieNode>
+                    <HomePage>
+                      <section>
+                      <section>
+                      <Story3D modelUrl="/models/co..." imageUrl="/images/pr..." imageAlt="NGOÀ Class...">
+                        <section ref={{current:null}} className="relative b..." aria-label="Découverte...">
+                          <div className="overflow-h...">
+                            <div>
+                            <div className="pointer-ev...">
+-                             <div className="absolute inset-0 opacity-40 mix-blend-luminosity">
+                      ...
+                  ...
+                ...
+    ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at Story3D (src/components/homepage/story-3d.tsx:226:9)
+    at HomePage (src/app/(store)/page.tsx:35:7)
+  224 |         </div>
+  225 |
+> 226 |         <div className="pointer-events-none absolute inset-x-0 top-0 h-[56%] lg:inset-y-0 lg:right-0 lg:left-auto lg:h-full lg:w-[58%]">
+      |         ^
+  227 |           {modelUrl && webgl && !failed && near && (
+  228 |             <ThreeBoundary onError={() => setFailed(true)}>
+  229 |               <Canvas
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+ GET / 200 in 817ms (next.js: 12ms, proxy.ts: 22ms, application-code: 783ms)
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="(store)/" loading={null}>
+        <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+          <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} unauthorized={undefined} ...>
+            <RedirectBoundary>
+              <RedirectErrorBoundary router={{...}}>
+                <InnerLayoutRouter url="/" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                  <SegmentViewNode type="page" pagePath="(store)/pa...">
+                    <SegmentTrieNode>
+                    <HomePage>
+                      <section>
+                      <section>
+                      <Story3D modelUrl="/models/co..." imageUrl="/images/pr..." imageAlt="NGOÀ Class...">
+                        <section ref={{current:null}} className="relative b..." aria-label="Découverte...">
+                          <div className="overflow-h...">
+                            <div>
+                            <div className="pointer-ev...">
+-                             <div className="absolute inset-0 opacity-40 mix-blend-luminosity">
+                      ...
+                  ...
+                ...
+    ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at Story3D (src/components/homepage/story-3d.tsx:226:9)
+    at HomePage (src/app/(store)/page.tsx:35:7)
+  224 |         </div>
+  225 |
+> 226 |         <div className="pointer-events-none absolute inset-x-0 top-0 h-[56%] lg:inset-y-0 lg:right-0 lg:left-auto lg:h-full lg:w-[58%]">
+      |         ^
+  227 |           {modelUrl && webgl && !failed && near && (
+  228 |             <ThreeBoundary onError={() => setFailed(true)}>
+  229 |               <Canvas
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+ GET /collections 200 in 1527ms (next.js: 1083ms, proxy.ts: 32ms, application-code: 413ms)
+ GET /collections/nouveautes 200 in 1521ms (next.js: 1221ms, proxy.ts: 12ms, application-code: 288ms)
+ GET /products/ngoa-classic-blanc-perle 200 in 2.3s (next.js: 1952ms, proxy.ts: 19ms, application-code: 358ms)
+ GET /products/ngoa-classic-bordeaux 200 in 426ms (next.js: 140ms, proxy.ts: 21ms, application-code: 265ms)
+ GET /about 200 in 786ms (next.js: 565ms, proxy.ts: 16ms, application-code: 204ms)
+ GET /contact 200 in 2.9s (next.js: 765ms, proxy.ts: 19ms, application-code: 2.2s)
+ GET /shop 200 in 1075ms (next.js: 600ms, proxy.ts: 18ms, application-code: 458ms)
+ GET /cart 200 in 660ms (next.js: 585ms, proxy.ts: 20ms, application-code: 55ms)
+ GET / 200 in 452ms (next.js: 49ms, proxy.ts: 10ms, application-code: 393ms)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+ GET /collections 200 in 298ms (next.js: 90ms, proxy.ts: 17ms, application-code: 190ms)
+ GET /collections/best-sellers 200 in 436ms (next.js: 175ms, proxy.ts: 12ms, application-code: 249ms)
+ GET /collections 200 in 229ms (next.js: 15ms, proxy.ts: 10ms, application-code: 204ms)
+ GET / 200 in 468ms (next.js: 14ms, proxy.ts: 13ms, application-code: 441ms)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+ GET /cart 200 in 187ms (next.js: 51ms, proxy.ts: 34ms, application-code: 102ms)
+ GET /shop 200 in 511ms (next.js: 61ms, proxy.ts: 21ms, application-code: 430ms)
+ GET /products/ngoa-classic-blanc-craie 200 in 305ms (next.js: 134ms, proxy.ts: 13ms, application-code: 158ms)
+ GET /shop?color=Blanc+Ciel 200 in 270ms (next.js: 13ms, proxy.ts: 9ms, application-code: 249ms)
+ GET /shop?color=Blanc+Perle 200 in 164ms (next.js: 14ms, proxy.ts: 10ms, application-code: 140ms)
+ GET /products/ngoa-classic-blanc-perle 200 in 398ms (next.js: 137ms, proxy.ts: 15ms, application-code: 246ms)
+ GET /cart 200 in 86ms (next.js: 14ms, proxy.ts: 13ms, application-code: 59ms)
+ GET /checkout 200 in 1283ms (next.js: 902ms, proxy.ts: 25ms, application-code: 356ms)
+ POST /api/checkout 200 in 1326ms (next.js: 1063ms, proxy.ts: 19ms, application-code: 244ms)
+✓ Compiled in 89ms
+[?25h
